@@ -1,0 +1,41 @@
+.table.is-borderless td,
+.table.is-borderless th {
+  border: 0;
+}
+
+.is-borderless {
+  border: 0 !important;
+}
+
+input[type='number'] {
+  max-width: 60px;
+}
+
+.width-input {
+  min-width: 60px;
+}
+
+.select select.no-border {
+  border-color: #fff;
+}
+
+section.login-no-header {
+  margin-top: -52px;
+  background-color: #ccffcc;
+}
+
+html {
+  background-color: hsl(0, 0%, 96%);
+}
+
+/* Chrome, Safari, Edge, Opera */
+.no-spin::-webkit-inner-spin-button,
+.no-spin::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Firefox */
+.no-spin {
+  -moz-appearance: textfield;
+}
